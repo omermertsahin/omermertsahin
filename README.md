@@ -12,8 +12,6 @@
   <a href="#featured-projects">Projects</a>
 </p>
 
-<br>
-
 ### About
 
 I'm a graduate student specializing in Machine Learning,
@@ -27,25 +25,21 @@ and mathematical optimization.
   <tr>
     <td width="50%" valign="top">
       <b>Machine Learning &amp; Deep Learning</b><br>
-      Model design, training, and evaluation in PyTorch, including
-      recurrent and attention-based architectures.
+      Neural networks, model training, evaluation, and temporal architectures.
     </td>
     <td width="50%" valign="top">
       <b>Reinforcement Learning &amp; Autonomous Systems</b><br>
-      Policy optimization, reward design, and robustness of agents
-      in simulated environments.
+      Policy optimization, reward engineering, and sequential decision-making.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <b>Data Science &amp; Statistical Modeling</b><br>
-      Experimental design, statistical inference, and turning data
-      into decisions people can act on.
+      Statistical inference, predictive modeling, and experimental design.
     </td>
     <td width="50%" valign="top">
       <b>Optimization &amp; Operations Research</b><br>
-      Linear and integer programming, stochastic models, and
-      decision-making under uncertainty.
+      Mathematical programming, stochastic modeling, and decision-making under uncertainty.
     </td>
   </tr>
 </table>
@@ -67,16 +61,19 @@ and mathematical optimization.
     <td width="60%" valign="top">
       <a href="https://github.com/omermertsahin/carla-ppo-autonomous-driving"><b>Safe and Adaptive Decision-Making for Autonomous Driving</b></a>
       <br><br>
-      Deep reinforcement learning for urban driving in the CARLA simulator.
-      A custom PPO implementation in PyTorch compares MLP, LSTM, and
-      frame-stacked attention policies across three scenarios of increasing
-      difficulty, with and without simulated sensor noise: 18 models and
-      9M training steps on Northeastern's Explorer HPC cluster.
+      Deep reinforcement learning for urban driving. Built a custom
+      reinforcement learning environment in the CARLA simulator and
+      implemented PPO from scratch in PyTorch.
       <br><br>
-      The best full-traffic policy completed <b>29 of 30</b> evaluation
-      routes with <b>no red-light or stop-sign violations</b>.
+      Compared MLP, LSTM, and frame-stacked attention policies across three
+      driving scenarios, with and without sensor noise: 18 model
+      configurations and 9 million training steps on Northeastern's
+      Explorer HPC cluster.
       <br><br>
-      <sub>Python · PyTorch · CARLA · Gymnasium · Slurm &nbsp;|&nbsp; Team project, CS5100</sub>
+      The best full-traffic model completed <b>29 of 30</b> evaluation
+      routes with sensor noise and <b>zero red-light or stop-sign violations</b>.
+      <br><br>
+      <sub>Python · PyTorch · CARLA · Gymnasium · Slurm · Apptainer &nbsp;|&nbsp; Team project, CS5100</sub>
     </td>
   </tr>
 </table>
