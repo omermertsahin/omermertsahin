@@ -28,7 +28,7 @@ and mathematical optimization.
       Neural networks, model training, evaluation, and temporal architectures.
     </td>
     <td width="50%" valign="top">
-      <b>Reinforcement Learning &amp; Autonomous Systems</b><br>
+      <b>Reinforcement Learning</b><br>
       Policy optimization, reward engineering, and sequential decision-making.
     </td>
   </tr>
@@ -63,7 +63,7 @@ and mathematical optimization.
       <br><br>
       Deep reinforcement learning for urban driving. Built a custom
       reinforcement learning environment in the CARLA simulator and
-      implemented PPO from scratch in PyTorch.
+      co-developed PPO from scratch in PyTorch.
       <br><br>
       Compared MLP, LSTM, and frame-stacked attention policies across three
       driving scenarios, with and without sensor noise: 18 model
